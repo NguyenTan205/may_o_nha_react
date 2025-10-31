@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Áo"
+    },
+    {
+      "id": 2,
+      "name": "Quần"
+    },
+    {
+      "id": 3,
+      "name": "Phụ kiện"
+    }
+  ],
+  "products": [
+    {
+      "id": "P001",
+      "name": "Áo thun cotton",
+      "importDate": "2025-10-01",
+      "quantity": 200,
+      "categoryId": 1
+    },
+    {
+      "id": "P002",
+      "name": "Quần jean xanh",
+      "importDate": "2025-09-15",
+      "quantity": 80,
+      "categoryId": 2
+    },
+    {
+      "id": "P003",
+      "name": "Nón lưỡi trai",
+      "importDate": "2025-10-10",
+      "quantity": 40,
+      "categoryId": 3
+    }
+  ]
+}
