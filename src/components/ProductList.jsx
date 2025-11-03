@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { fetchProducts, fetchCategories } from "../api/api";
-import SearchBar from "./SearchBar";
+import SearchBar from "./Search";
 import ProductTable from "./ProductTable";
 
 export default function ProductList() {
@@ -25,7 +25,7 @@ export default function ProductList() {
             const matchCat = qCat === "" || String(p.categoryId) === String(qCat);
             return matchName && matchCat;
         })
-        .sort((a, b) => b.quantity - a.quantity); // giảm dần
+        .sort((a, b) => b.quantity - a.quantity);
 
     return (
         <div>

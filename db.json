@@ -1,38 +1,45 @@
 {
   "categories": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Áo"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Quần"
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Phụ kiện"
     }
   ],
   "products": [
     {
       "id": "P001",
-      "name": "Áo thun cotton",
+      "name": "Áo thun",
       "importDate": "2025-10-01",
-      "quantity": 200,
+      "quantity": 300,
       "categoryId": 1
     },
     {
       "id": "P002",
-      "name": "Quần jean xanh",
+      "name": "Quần jean",
       "importDate": "2025-09-15",
       "quantity": 80,
       "categoryId": 2
     },
     {
       "id": "P003",
-      "name": "Nón lưỡi trai",
+      "name": "Mũ MLB",
       "importDate": "2025-10-10",
       "quantity": 40,
+      "categoryId": 3
+    },
+    {
+      "id": "P004",
+      "name": "Mũ len",
+      "importDate": "2025-10-10",
+      "quantity": 50,
       "categoryId": 3
     }
   ]

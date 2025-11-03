@@ -69,7 +69,7 @@ export default function ProductForm() {
             categoryId: Number(form.categoryId)
         };
         await updateProduct(form.id, payload);
-        alert("✅ Cập nhật thành công!");
+        alert("Cập nhật thành công!");
         nav("/");
     }
 
